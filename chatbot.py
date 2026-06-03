@@ -2,6 +2,7 @@ import random
 import time
 count = 0
 
+#calculator
 def calculator(a, b, operation):
         if operation == "add":
             return a + b
@@ -17,6 +18,7 @@ def calculator(a, b, operation):
         else:
             return -1
         
+#mathquiz       
 def math_quiz1(timer):
     global count
     num1 = random.randint(1,15)
@@ -33,6 +35,7 @@ def math_quiz1(timer):
             count += 1
     return count
 
+#mathquiz
 def math_quiz(timer):
     global count
     for i in range(10):
@@ -43,6 +46,7 @@ def math_quiz(timer):
     else:
         print(f"You got {count}/10. Execellent work!  \n")
     
+#rockpaperscissors
 def rps():
 
     count1 = 0
@@ -70,6 +74,7 @@ def rps():
     else:
         print(f"You got {count1}/10. Execellent work!  \n")
 
+#moodchecker
 def mood_checker(name):
     sad_response = ["I hope your day gets better!", "I am here to cheer you up!", "Don't give up!"]
     happy_response = ["Glad to hear it!", "That's awesome!", "Keep smiling!"]
@@ -80,19 +85,19 @@ def mood_checker(name):
     print("\n--- Mood Checker ---\n")
 
     while True:
-        message = input(f"{name}:").lower()
+        message = input(f"{name}: ").lower()
 
         if ("sad" in message) or ("depressed" in message) or ("lonely" in message):
-            print(f"SaraGPT:{random.choice(sad_response)}")
+            print(f"SaraGPT: {random.choice(sad_response)}")
         elif ("happy" in message) or ("joyful" in message) or ("cheerful" in message):
-            print(f"SaraGPT:{random.choice(happy_response)}")
+            print(f"SaraGPT: {random.choice(happy_response)}")
         elif ("angry" in message) or ("irritated" in message) or ("frustrated" in message):
-            print(f"SaraGPT:{random.choice(angry_response)}")
+            print(f"SaraGPT: {random.choice(angry_response)}")
         elif ("excited" in message) or ("eager" in message) or ("glad" in message):
-            print(f"SaraGPT:{random.choice(excited_response)}")
+            print(f"SaraGPT: {random.choice(excited_response)}")
         elif ("hungry" in message) or ("starving" in message) or ("peckish" in message):
-            print(f"SaraGPT:{random.choice(hungry_response)}")
-        elif "bye" in message:
+            print(f"SaraGPT: {random.choice(hungry_response)}")
+        elif ("bye" in message) or ("exit" in message) or ("quit" in message):
             print("SaraGPT: Goodbye! \n")
             break
         else:
@@ -105,6 +110,7 @@ while True:
     print("Main menu: \n1. Calculator \n2. Guess my number game \n3. Math Quiz\n4. Rock Paper Scissors\n5. Mood Checker \n6. Exit\n")
     num = input("Enter the of the option you would like to choose: ")
 
+#calculator
     if num == "1":
         print("\n--- Calculator ---\n")
 
@@ -118,7 +124,7 @@ while True:
         else:
             print("The answer is",x)
         print("Good job! I will now redirect you to the main menu where you can continue using the calculator or explore something new!\n")
-    
+#guessmynumbergame
     elif num == "2":
         print("\n--- Guess my number game ---\n")
 
@@ -140,7 +146,7 @@ while True:
         if guess != num1:
             print("sorry you did not get the number right. the number is", num)
         print("Good job! I will now redirect you to the main menu where you can continue playing this game or explore something new!\n")
-    
+ #mathquiz    
     elif num == "3":
          
         print("\n--- Math Quiz ---\n")
@@ -159,16 +165,16 @@ while True:
             math_quiz(timer)
         else:
             print("Invalid choice.")
-    
+#rockpaperscissors  
     elif num == "4":
         print("\n--- Rock Paper Scissors ---\n")
 
         print("You chose Rock, Paper, Scissors.\nYou will have the option to choose one. You will have ten chances to beat the bot!")
         rps()
-
+#moodchecker
     elif num == "5":
         mood_checker(name)
-
+#exit
     elif num == "6":
 
 
